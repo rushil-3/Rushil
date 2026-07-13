@@ -1,0 +1,6 @@
+{
+  "name": "NEET PG Practice & Analytics Hub",
+  "description": "Comprehensive practice tool with 20 Grand Tests, high-yield subject explanations, interactive standard book topics, quick-revision flashcards, and deep performance analytics for NEET PG aspirants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
